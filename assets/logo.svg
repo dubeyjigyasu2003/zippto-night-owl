@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="40" viewBox="0 0 152 40">
+  <rect width="152" height="40" rx="10" fill="#0a1230"/>
+  <rect width="40" height="40" rx="10" fill="#e0b04b"/>
+  <path d="M26.5 24.5A10 10 0 0 1 15.5 11a10.5 10.5 0 1 0 11 13.5z" fill="#0b1730"/>
+  <circle cx="27" cy="13" r="2" fill="#0b1730"/>
+  <text x="52" y="19" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Zippto</text>
+  <text x="52" y="34" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#9fb0cf">NIGHT OWL</text>
+</svg>

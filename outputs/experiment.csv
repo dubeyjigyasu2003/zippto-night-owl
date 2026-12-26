@@ -1,0 +1,11 @@
+measure,free_delivery,control,difference,low,high,p_value
+Before launch: orders per user,3.408,3.414,-0.007,-0.065,0.052,0.826
+Before launch: days since signup,253.617,256.569,-2.952,-5.161,-0.742,0.009
+Conversion: % of users with a night order,21.528,21.175,0.353,-0.431,1.137,0.377
+Frequency: night orders per user,0.747,0.65,0.097,0.067,0.126,0.0
+Average night order value (Rs),473.893,474.338,-0.445,-6.448,5.558,0.884
+"Night margin per user (Rs, before store cost)",27.821,40.298,-12.477,-14.155,-10.799,0.0
+Day orders per user,3.454,3.421,0.033,-0.026,0.091,0.275
+Night orders per user in weeks 1 and 2,0.209,0.158,0.05,0.04,0.061,0.0
+Night orders per user in weeks 7 and 8,0.172,0.166,0.006,-0.004,0.016,0.229
+Change from weeks 1-2 to weeks 7-8,-0.037,0.008,-0.044,-0.056,-0.033,0.0
