@@ -1,0 +1,29 @@
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+primaryColor = "#3057e1"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f5fd"
+textColor = "#17213f"
+borderColor = "#dde5f5"
+baseRadius = "10px"
+
+# The colours that app.py calls "blue", "green", "orange", "violet", ":red[...]" and so on
+blueColor = "#3057e1"
+greenColor = "#0e9f83"
+orangeColor = "#d98a0b"
+violetColor = "#b0389a"
+redTextColor = "#d8404a"
+greenTextColor = "#0e9f83"
+blueTextColor = "#3057e1"
+yellowTextColor = "#ffd166"
+
+[theme.sidebar]
+backgroundColor = "#0a1230"
+secondaryBackgroundColor = "#22336f"
+textColor = "#e2e8fa"
+borderColor = "#33468c"
+primaryColor = "#ffd166"
+
+[client]
+toolbarMode = "minimal"
