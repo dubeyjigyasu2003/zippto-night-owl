@@ -222,6 +222,7 @@ I used Claude Code (Claude Opus 5.6) for this project. The brief allows it.
 - **The main night numbers are worked out twice.** `build.py` cleans the raw file again in pandas, without the SQL, and gets the same number of night orders, order value, margin and on-time %.
 - **Claude worked out 167 numbers of this report again** with separate code. All of them match.
 - **The search bar was tested with about 60 questions.** It read "calculate" as "late". That is fixed now.
+- **I tested the live dashboard.** I typed only "Hyderabad" and got no answer. Now it shows the margin.
 - **A check from the business itself:** there are 0 night orders before 28 September, when nights began.
 - **City names match the city of the store**, which comes from a different file.
 - **The store cost adds up:** all orders together carry 16 stores x 56 nights x Rs 2,300 = Rs 20,60,800.

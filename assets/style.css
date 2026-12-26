@@ -3,7 +3,7 @@
 /* The page and the side menu */
 .stApp { background: linear-gradient(#dfe8fb, #f3f6fc 420px); }
 .stAppHeader { background: transparent; }
-.stMainBlockContainer { max-width: 1440px; padding: 40px 36px; }
+.stMainBlockContainer { max-width: 1440px; padding: 40px clamp(24px, 2.2vw, 36px); }
 .stSidebar { background: linear-gradient(#0a1230, #16245c 60%, #223a94); }
 .modebar { display: none; }
 
@@ -26,7 +26,7 @@
 [class*="st-key-card"] .stMarkdown h3 { color: #3057e1; font-size: 18px; padding: 12px 0; }
 
 /* The number cards. clamp(12px, 0.9vw, 13px) means: smaller on a small laptop, but always between 12 and 13. */
-.stMetric > div:first-child { padding: 14px 12px 4px; }
+.stMetric > div:first-child { padding: 14px clamp(8px, 0.7vw, 12px) 4px; }
 .stMetric p { font-size: clamp(12px, 0.9vw, 13px); }
 [data-testid="stMetricValue"], [data-testid="stMetricValue"] p { font-size: clamp(21px, 1.7vw, 25px); font-weight: 700; }
 
@@ -50,8 +50,8 @@
 .st-key-banner [style*="14, 159, 131"] { color: #74e5c3 !important; }
 
 /* The search bar and its examples */
-.stButton button { border-radius: 99px; min-height: 30px; padding: 3px 10px; }
-.stButton button p { font-size: 13px; }
+.stButton button { border-radius: 99px; min-height: 30px; padding: 3px clamp(6px, 0.6vw, 10px); }
+.stButton button p { font-size: clamp(12px, 0.9vw, 13px); }
 [data-testid="stTextInputRootElement"] { background: white; border: 1px solid #9db3f2; box-shadow: 0 6px 18px rgba(48, 87, 225, 0.16); }
 
 /* Tablets and half-size windows: three number cards in a row, and one chart in a row */

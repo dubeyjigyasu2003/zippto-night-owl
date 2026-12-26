@@ -131,8 +131,8 @@ def show_answer(question):
     """Turn the question into SQL, run it, and show the answer beside the query."""
     sql = bonus.make_sql(question)
     if sql == "":
-        st.info("I can't answer that one. Please use a word like orders, margin, GMV, late or refund. "
-                "The 12 answers page has the answers to the 12 questions.")
+        st.info("I can't answer that one. Try a word like orders, margin, GMV, late or refund, "
+                "or open the page \"12 answers\" in the menu.")
         return
     answer = duckdb.connect().sql(sql).df()             # a new connection, so two people can search at once
     box = card(st, "Answer: " + question, "Delivered orders since launch. The filters do not change this answer.")
@@ -142,7 +142,7 @@ def show_answer(question):
         left.metric(name.replace("_", " "), f"{answer[name][0]:,}")
     else:
         left.plotly_chart(charts.answer_bars(answer))
-    right.code(sql, language="sql")
+    right.code(sql, language="sql", wrap_lines=True)
 
 
 # ---------- The filters ----------

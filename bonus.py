@@ -52,8 +52,9 @@ SAME = {"late night": "night", "latest": "last", "cities": "city", "bangalore": 
         "user": "customer", "aov": "order value", "average gmv": "order value", "sales": "gmv",
         "profit": "margin", "loss": "margin", "money": "margin"}
 
-# Questions with these words need a longer query. The search bar says that it cannot answer them.
-TOO_HARD = ["per customer", "repeat", "share", "lift", "duplicate", "cancel", "16 weeks", "before", "forecast"]
+# The search bar cannot answer questions with these words, and it says so.
+TOO_HARD = ["per customer", "repeat", "share", "lift", "duplicate", "cancel", "16 weeks", "before", "forecast",
+            "cost", "fee", "discount", "revenue", "rider"]
 
 MEASURES = {"order": "count(*) AS orders",
             "customer": "count(DISTINCT customer_id) AS customers",
@@ -86,8 +87,6 @@ def make_sql(question):
     for word in MEASURES:
         if " " + word in question:
             measure = MEASURES[word]
-    if measure == "":
-        return ""
 
     # Which orders to use
     has_night = "night" in question                           # this also finds "midnight"
@@ -113,6 +112,14 @@ def make_sql(question):
         group = "period"
     if len(cities) > 1:
         group = "city"
+
+    # "Hyderabad" does not say what to calculate. Then show the margin, by day and by night.
+    if measure == "":
+        if "how many" in question or (where == "since_launch" and group == ""):
+            return ""
+        measure = MEASURES["margin"]
+        if group == "" and not has_night and not has_day:
+            group = "period"
 
     # Put the pieces together
     if group == "":
